@@ -6,7 +6,7 @@ const testDir = defineBddConfig({
   features: 'features/*.feature',
   steps: 'src/steps/*.ts',
   // 👇 ADD THIS LINE TO LINK YOUR FIXTURE TO THE COMPILER
-  importTestFrom: 'src/fixtures/bdd-fixtures.ts', 
+  // importTestFrom: 'src/fixtures/bdd-fixtures.ts', 
 });
 
 export default defineConfig({
